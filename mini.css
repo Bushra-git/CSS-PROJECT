@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+.main_box {
+    background-image: url(photo\ \(2\).jpg);
+    height: 100vh;
+    background-size: cover;
+    }
+.btn_one{
+position :absolute;
+left : 20px;
+top: 30px;
+color: white;
+font-size: 30px;
+}
+.btn_two{
+    position:absolute;
+    left: 225px;
+    top :30px
+}
+.logo {
+    position: absolute;
+    left :20 px;
+    top: 30 px;
+    color:white;
+    font-size: 30px;
+}.sidebar_menu{
+    background-color: rgba(255,255,255,0.1);
+    height:100%;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    position: absolute;
+    left:-300px;;
+}
+.sidebar_menu .logo a {
+    position:absolute;
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+ font-style: bold;
+ top: 30px;
+ left:60px;
+    
+}
+.sidebar_menu .menu {
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    width: 200px;
+    font-size:20px;
+    line-height: 66px;
+   
+
+}
+.sidebar_menu .menu i, a {
+    color:aliceblue;
+    text-decoration: none;;
+       
+}
+
+
+.sidebar_menu .menu li:hover {
+    color: goldenrod;
+    text-decoration: none;
+    box-shadow: 0px 0px 5px rgba(255,255,255,1);
+}
+.sidebar_menu .logo a:hover {
+    color:white;
+    text-decoration: none;
+    box-shadow: 0px 0px 5px rgba(255,255,255,1);
+}
+#check:checked ~ .sidebar_menu {
+    left:0px;
+}
+#check:checked ~ .btn_one {
+    left: 250px;
+    display :none;
+}
+#check {
+    display: none;
+}
+.sidebar_menu .social_media{
+    position:absolute;
+    bottom:90px;
+    left: 35px;
+    padding: 10px;
+    font-size: 20px;
+    color: rgba(255,255,255,1);
+    
+
+}
+.social_media ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.social_media i:hover{
+    color: grey;
+    font-size: 30px;
+    transition: 0.3s;
+    
+}
